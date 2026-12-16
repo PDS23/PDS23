@@ -6,7 +6,7 @@
 
 # PEDRO SILVA
 
-### DATA ENGINEERING · PYTHON · GEOINFORMATION
+### DATA ENGINEERING · GEOGRAPHIC INFORMATION SYSTEM (GIS)
 
 **Building data solutions through engineering, automation and geospatial technologies.**
 
@@ -24,7 +24,7 @@
 
 Geography graduate and GIS professional with a postgraduate specialization in Geoprocessing and Remote Sensing.
 
-My work combines **Python development, data integration, geospatial databases and automation**, with a growing focus on Data Engineering and scalable data solutions.
+My work combines **development, data integration, geospatial databases and automation**, with a growing focus on Data Engineering and scalable data solutions.
 
 Currently interested in building reliable data pipelines, processing large datasets and designing structured data environments.
 
